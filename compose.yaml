@@ -1,0 +1,11 @@
+name: glpi-evolution-zabbix
+
+include:
+
+  - GLPI/glpi.yml
+  - Zabbix/zabbix.yml
+
+
+networks:
+  stack_network:
+    external: true
